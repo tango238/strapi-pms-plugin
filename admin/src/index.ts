@@ -13,8 +13,8 @@ export default {
         defaultMessage: 'Hello World',
       },
       Component: async () => {
-        const { App } = await import('./pages/App');
-        return App;
+        const component = await import('./pages/App');
+        return component;
       },
     });
 

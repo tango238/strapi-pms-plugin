@@ -1,3 +1,3 @@
-import { HandWaving } from '@strapi/icons';
+import { Puzzle } from '@strapi/icons';
 
-export const PluginIcon = () => <HandWaving />;
+export const PluginIcon = () => <Puzzle />;

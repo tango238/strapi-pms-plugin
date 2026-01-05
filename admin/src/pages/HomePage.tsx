@@ -1,4 +1,4 @@
-import { Main } from '@strapi/design-system';
+import { Box, Typography } from '@strapi/design-system';
 import { useIntl } from 'react-intl';
 import { getTranslation } from '../utils/getTranslation';
 
@@ -6,8 +6,7 @@ export const HomePage = () => {
   const { formatMessage } = useIntl();
 
   return (
-    <Main>
-      <div style={{ padding: '40px' }}>
+    <Box padding={10}>
         <h1 style={{ fontSize: '2rem', marginBottom: '20px' }}>
           {formatMessage({
             id: getTranslation('homepage.title'),
@@ -42,7 +41,6 @@ export const HomePage = () => {
             </li>
           </ul>
         </div>
-      </div>
-    </Main>
+    </Box>
   );
 };
