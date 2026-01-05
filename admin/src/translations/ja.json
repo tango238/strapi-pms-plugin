@@ -1,0 +1,6 @@
+{
+  "hello-world.plugin.name": "Hello World",
+  "hello-world.homepage.title": "Hello World プラグイン",
+  "hello-world.homepage.description": "Strapi 5 の初めてのプラグインへようこそ！",
+  "hello-world.homepage.api.title": "API エンドポイント"
+}
